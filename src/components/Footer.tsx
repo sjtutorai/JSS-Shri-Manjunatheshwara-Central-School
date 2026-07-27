@@ -39,8 +39,13 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenDisclosureMo
           {/* Col 1: School Identity & Patron */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-2xl bg-amber-400 text-indigo-950 flex items-center justify-center font-bold shadow-md">
-                <GraduationCap className="w-6 h-6" />
+              <div className="w-12 h-12 rounded-full bg-white text-indigo-950 flex items-center justify-center p-1 shadow-md shrink-0 border border-amber-300 overflow-hidden">
+                <img 
+                  src={SCHOOL_INFO.logoUrl} 
+                  alt="JSS SMCS Official Logo" 
+                  className="w-full h-full object-contain"
+                  referrerPolicy="no-referrer"
+                />
               </div>
               <div>
                 <h3 className="text-white font-serif font-bold text-base">JSS SMCS Dharwad</h3>

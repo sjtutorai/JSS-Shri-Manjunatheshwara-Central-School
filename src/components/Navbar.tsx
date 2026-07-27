@@ -92,9 +92,14 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="flex items-center gap-4 cursor-pointer group"
             onClick={() => handleNavClick('home')}
           >
-            {/* School Crest / Emblem Circle with Frosted Ring */}
-            <div className="w-12 h-12 bg-indigo-900 rounded-full flex items-center justify-center text-white font-bold text-xl ring-4 ring-white/60 shadow-lg group-hover:scale-105 transition-transform shrink-0">
-              JSS
+            {/* School Crest / Official Emblem Logo */}
+            <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center p-1 ring-4 ring-indigo-900/10 shadow-md group-hover:scale-105 transition-transform shrink-0 overflow-hidden border border-amber-200">
+              <img 
+                src={SCHOOL_INFO.logoUrl} 
+                alt="JSS SMCS Official Logo" 
+                className="w-full h-full object-contain"
+                referrerPolicy="no-referrer"
+              />
             </div>
 
             <div>

@@ -19,17 +19,29 @@ export const AboutPage: React.FC = () => {
     <div className="space-y-12 pb-12 font-sans">
       
       {/* Banner Header */}
-      <section className="relative overflow-hidden rounded-[32px] mx-4 sm:mx-6 lg:mx-8 my-4 backdrop-blur-xl bg-indigo-950/90 text-white py-12 px-6 sm:px-8 border border-white/20 shadow-2xl">
-        <div className="max-w-7xl mx-auto space-y-4 relative z-10 text-center md:text-left">
-          <span className="text-xs font-bold text-amber-950 uppercase tracking-widest bg-amber-400/90 px-3.5 py-1.5 rounded-full border border-amber-300 shadow-sm inline-block">
-            About Our Institution
-          </span>
-          <h1 className="text-3xl sm:text-5xl font-serif font-extrabold text-white tracking-tight">
-            History, Vision & CBSE Legacy
-          </h1>
-          <p className="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
-            Discover the heritage, leadership, and educational ethos of JSS Shri Manjunatheshwara Central School (JSS SMCS), Vidyagiri, Dharwad.
-          </p>
+      <section className="relative overflow-hidden rounded-[32px] mx-4 sm:mx-6 lg:mx-8 my-4 backdrop-blur-xl bg-indigo-950/90 text-white py-10 px-6 sm:px-8 border border-white/20 shadow-2xl">
+        <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 relative z-10 text-center md:text-left">
+          <div className="space-y-3">
+            <span className="text-xs font-bold text-amber-950 uppercase tracking-widest bg-amber-400/90 px-3.5 py-1.5 rounded-full border border-amber-300 shadow-sm inline-block">
+              About Our Institution
+            </span>
+            <h1 className="text-3xl sm:text-5xl font-serif font-extrabold text-white tracking-tight">
+              History, Vision & CBSE Legacy
+            </h1>
+            <p className="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
+              Discover the heritage, leadership, and educational ethos of JSS Shri Manjunatheshwara Central School (JSS SMCS), Vidyagiri, Dharwad.
+            </p>
+          </div>
+          
+          {/* JSS SMCS Official Crest / Logo */}
+          <div className="w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full p-2 border-4 border-amber-300/80 shadow-2xl shrink-0 flex items-center justify-center overflow-hidden">
+            <img 
+              src={SCHOOL_INFO.logoUrl} 
+              alt="JSS SMCS Official Crest Logo" 
+              className="w-full h-full object-contain"
+              referrerPolicy="no-referrer"
+            />
+          </div>
         </div>
       </section>
 

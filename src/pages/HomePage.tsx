@@ -61,8 +61,13 @@ export const HomePage: React.FC<HomePageProps> = ({
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-16 text-center space-y-8">
           
           {/* Top Badge */}
-          <div className="inline-flex items-center gap-2 bg-indigo-100/80 text-indigo-950 border border-indigo-200 px-5 py-1.5 rounded-full text-xs font-bold tracking-widest backdrop-blur-md shadow-md">
-            <Sparkles className="w-4 h-4 text-amber-600" />
+          <div className="inline-flex items-center gap-2.5 bg-white/95 text-indigo-950 border border-amber-200 px-4 py-1.5 rounded-full text-xs font-bold tracking-widest backdrop-blur-md shadow-lg">
+            <img 
+              src={SCHOOL_INFO.logoUrl} 
+              alt="JSS SMCS Logo" 
+              className="w-6 h-6 object-contain shrink-0"
+              referrerPolicy="no-referrer"
+            />
             <span>Janata Shikshana Samiti • Estd. 2004</span>
           </div>
 

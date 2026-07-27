@@ -11,6 +11,7 @@ import {
 export const SCHOOL_INFO = {
   name: "JSS Shri Manjunatheshwara Central School",
   shortName: "JSS SMCS",
+  logoUrl: "https://i.ibb.co/5xFM1K08/Jss-Logo-2.png",
   tagline: "Nurturing Character, Intellect and Excellence since 2004",
   motto: "Work is Worship (KAYAKAVE KAILASA)",
   location: "Vidyagiri, Dharwad, Karnataka 580004",
