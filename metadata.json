@@ -1,0 +1,6 @@
+{
+  "name": "JSS Shri Manjunatheshwara Central School",
+  "description": "Official website for JSS Shri Manjunatheshwara Central School (JSS SMCS), Vidyagiri, Dharwad - CBSE Affiliation No. 830130.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
