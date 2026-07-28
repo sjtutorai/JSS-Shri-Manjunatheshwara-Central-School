@@ -34,7 +34,7 @@ export const SCHOOL_INFO = {
   managementName: "Janata Shikshana Samiti (JSS), Dharwad & JSS Mahavidyapeetha",
   patronBlessings: "His Holiness Jagadguru Sri Shivarathri Deshikendra Mahaswamiji",
   presidentName: "Dr. D. Veerendra Heggade",
-  mapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.852150346206!2d75.0065!3d15.4294!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8d728511a51a1%3A0x6730722216694601!2sVidyagiri%2C%20Dharwad%2C%20Karnataka%20580004!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+  mapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.5910385966624!2d75.01772027581179!3d15.439259885152802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8d2647f9751b1%3A0x79c26677cff925db!2sJSS%20Sri%20Manjunatheshwar%20Central%20School!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
 };
 
 export const STATISTICS = [
