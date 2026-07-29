@@ -1,11 +1,40 @@
 import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
+import { VitePWA } from 'vite-plugin-pwa';
 import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react(), 
+      tailwindcss(),
+      VitePWA({
+        registerType: 'autoUpdate',
+        includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'masked-icon.svg'],
+        manifest: {
+          name: 'JSS SMCS Official',
+          short_name: 'JSS SMCS',
+          description: 'Official website for JSS Shri Manjunatheshwara Central School',
+          theme_color: '#ffffff',
+          icons: [
+            {
+              src: 'https://i.ibb.co/5xFM1K08/Jss-Logo-2.png',
+              sizes: '192x192',
+              type: 'image/png'
+            },
+            {
+              src: 'https://i.ibb.co/5xFM1K08/Jss-Logo-2.png',
+              sizes: '512x512',
+              type: 'image/png'
+            }
+          ]
+        },
+        workbox: {
+          globPatterns: ['**/*.{js,css,html,ico,png,svg,webp}']
+        }
+      })
+    ],
     resolve: {
       alias: {
         '@': path.resolve(__dirname, '.'),
