@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState, useEffect } from 'react';
 import { PageTab, GalleryItem } from '../types';
 import { 
   SCHOOL_INFO, 
@@ -7,7 +7,8 @@ import {
   FACILITIES, 
   NEWS_EVENTS, 
   GALLERY_ITEMS, 
-  TESTIMONIALS 
+  TESTIMONIALS,
+  ALL_TAGLINES
 } from '../data/schoolData';
 import { 
   GraduationCap, 
@@ -41,6 +42,15 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenLightbox,
   onOpenDisclosureModal
 }) => {
+  const [taglineIndex, setTaglineIndex] = useState(0);
+
+  useEffect(() => {
+    const interval = setInterval(() => {
+      setTaglineIndex((prev) => (prev + 1) % ALL_TAGLINES.length);
+    }, 3000);
+    return () => clearInterval(interval);
+  }, []);
+
   return (
     <div className="space-y-16 pb-12 font-sans">
       
@@ -82,6 +92,14 @@ export const HomePage: React.FC<HomePageProps> = ({
             <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
               Nurturing intellect, ethical integrity, and academic mastery in the cultural heartland of Karnataka under the divine inspiration of His Holiness Jagadguru Sri Shivarathri Deshikendra Mahaswamiji.
             </p>
+            <div className="h-8 mt-4 flex items-center justify-center">
+              <p 
+                key={taglineIndex} 
+                className="text-amber-400 font-bold text-lg sm:text-xl tracking-wide animate-[pulse_3s_ease-in-out_infinite]"
+              >
+                {ALL_TAGLINES[taglineIndex]}
+              </p>
+            </div>
           </div>
 
           {/* Action CTAs */}

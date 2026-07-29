@@ -37,6 +37,38 @@ export const SCHOOL_INFO = {
   mapsEmbedUrl: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.5910385966624!2d75.01772027581179!3d15.439259885152802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb8d2647f9751b1%3A0x79c26677cff925db!2sJSS%20Sri%20Manjunatheshwar%20Central%20School!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
 };
 
+export const ALL_TAGLINES = [
+  "Your Future, Our Mission.",
+  "Where Dreams Become Reality.",
+  "Inspiring Minds. Creating Leaders.",
+  "Learn Today. Lead Tomorrow.",
+  "Knowledge. Character. Excellence.",
+  "Building Bright Futures.",
+  "Empowering Every Learner.",
+  "Innovation Begins Here.",
+  "Think Beyond. Achieve Beyond.",
+  "Shaping Tomorrow's Leaders.",
+  "Dream. Discover. Deliver.",
+  "Learn. Lead. Inspire.",
+  "Together We Rise.",
+  "Excellence Every Day.",
+  "Knowledge with Purpose.",
+  "Grow. Shine. Succeed.",
+  "Beyond Books. Beyond Limits.",
+  "One School. Endless Possibilities.",
+  "Where Excellence Meets Innovation.",
+  "Creating Leaders for a Better Tomorrow.",
+  "Excellence in Education, Excellence in Life.",
+  "Every Student. Every Dream. Every Success.",
+  "The Future Starts Here.",
+  "Your Dreams. Our Commitment.",
+  "Your Success. Our Pride.",
+  "Your Potential. Our Purpose.",
+  "Your Journey. Our Inspiration.",
+  "Your Future. Our Responsibility.",
+  "Your Vision. Our Mission."
+];
+
 export const STATISTICS = [
   { label: "Years of Educational Excellence", value: 20, suffix: "+" },
   { label: "Enrolled Students (Nursery - Grade X)", value: 2100, suffix: "+" },
