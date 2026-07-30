@@ -53,12 +53,21 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
       {/* Content Container */}
       <div className="max-w-4xl w-full backdrop-blur-2xl bg-indigo-950/80 rounded-[32px] overflow-hidden border border-white/20 shadow-2xl flex flex-col">
         <div className="relative aspect-video bg-black/40 flex items-center justify-center overflow-hidden">
-          <img
-            src={item.imageUrl}
-            alt={item.title}
-            referrerPolicy="no-referrer"
-            className="w-full h-full object-cover"
-          />
+          {item.type === 'video' && item.videoUrl ? (
+            <video
+              src={item.videoUrl}
+              controls
+              autoPlay
+              className="w-full h-full object-cover"
+            />
+          ) : (
+            <img
+              src={item.imageUrl}
+              alt={item.title}
+              referrerPolicy="no-referrer"
+              className="w-full h-full object-cover"
+            />
+          )}
           <span className="absolute top-4 left-4 bg-amber-400 text-indigo-950 px-3.5 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-md">
             {item.category}
           </span>

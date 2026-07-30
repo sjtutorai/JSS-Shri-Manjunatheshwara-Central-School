@@ -31,7 +31,6 @@ export const Navbar: React.FC<NavbarProps> = ({
     { tab: 'home', label: 'Home' },
     { tab: 'about', label: 'About Us' },
     { tab: 'principal', label: 'Principal & Leadership' },
-    { tab: 'news', label: 'News & Events' },
     { tab: 'admissions', label: 'Online Registration' },
     { tab: 'contact', label: 'Contact Us' },
   ];

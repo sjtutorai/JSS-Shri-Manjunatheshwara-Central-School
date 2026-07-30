@@ -53,7 +53,9 @@ export interface GalleryItem {
   id: string;
   title: string;
   category: 'Campus' | 'Academic' | 'Sports' | 'Cultural' | 'Celebrations';
+  type?: 'image' | 'video';
   imageUrl: string;
+  videoUrl?: string;
   description: string;
 }
 

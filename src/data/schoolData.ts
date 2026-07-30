@@ -185,10 +185,10 @@ export const NEWS_EVENTS: NewsItem[] = [
   {
     id: "news-1",
     title: "Admissions Open for Academic Year 2026-2027",
-    date: "July 20, 2026",
+    date: "June 1, 2026",
     category: "Circular",
-    summary: "Online and offline registration forms for Nursery to Grade IX are now available. Parents can submit enquiries online or visit campus.",
-    content: "JSS Shri Manjunatheshwara Central School, Vidyagiri, Dharwad invites applications for admission for the academic year 2026-27. Limited seats available in Kindergarten, Primary, and High School grades. Admission is strictly based on CBSE merit guidelines and interactive assessment.",
+    summary: "Online and offline registration forms for Nursery to Grade IX are now available from June 1 to June 30. Parents can submit enquiries online or visit campus.",
+    content: "JSS Shri Manjunatheshwara Central School, Vidyagiri, Dharwad invites applications for admission for the academic year 2026-27. Admissions are officially open from June 1 to June 30. Limited seats available in Kindergarten, Primary, and High School grades. Admission is strictly based on CBSE merit guidelines and interactive assessment.",
     isImportant: true,
     downloadUrl: "#admissions"
   },
@@ -326,46 +326,308 @@ export const FACULTY_MEMBERS: FacultyMember[] = [
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
-    id: "gal-1",
-    title: "Lush Green Vidyagiri Campus Facade",
-    category: "Campus",
-    imageUrl: "https://i.ibb.co/PvTT4jCb/JSS-SMCS-Photo.webp",
-    description: "The main academic block surrounded by landscaped lawns in Vidyagiri, Dharwad."
-  },
-  {
-    id: "gal-2",
-    title: "Science Laboratory Experimentation",
-    category: "Academic",
-    imageUrl: "https://i.ibb.co/603XjLW6/Gemini-Generated-Image-r97ydur97ydur97y.png",
-    description: "Students conducting hands-on physics and chemistry experiments under faculty guidance."
-  },
-  {
-    id: "gal-3",
-    title: "Annual Sports Day Championship",
-    category: "Sports",
-    imageUrl: "https://i.ibb.co/v4XkYQ61/Kadamba-Stadium.webp",
-    description: "Track and field sprint events during the Annual Athletic Meet on school sports grounds."
-  },
-  {
-    id: "gal-4",
-    title: "Cultural Song & Folk Dance Performance",
-    category: "Cultural",
-    imageUrl: "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&q=80&w=800",
-    description: "Students showcasing traditional Karnataka heritage folk dances on Annual Day."
-  },
-  {
-    id: "gal-5",
-    title: "Interactive Smart Classroom Session",
-    category: "Academic",
-    imageUrl: "https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800",
-    description: "Digital interactive learning using smartboard visual modules in Grade VIII."
-  },
-  {
-    id: "gal-6",
-    title: "Yoga & Mindfulness Morning Assembly",
+    id: "gal-photo-1",
+    title: "Environment Day Green Initiative",
     category: "Celebrations",
-    imageUrl: "https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&q=80&w=800",
-    description: "Students participating in mass yoga and pranayama session during World Yoga Day."
+    type: "image",
+    imageUrl: "https://i.ibb.co/XfDdTBFz/IMG-20260729-142106-2.jpg",
+    description: "Students and teachers celebrating World Environment Day with green plantation drives at JSS SMCS Dharwad."
+  },
+  {
+    id: "gal-photo-2",
+    title: "Classroom Learning & Interactive Session",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/8nw5vFsz/IMG-20260729-142126.jpg",
+    description: "Engaging classroom activities promoting interactive learning and student participation."
+  },
+  {
+    id: "gal-photo-3",
+    title: "Primary Section Experiential Activity",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/vxFGD1L9/IMG-20260729-142132.jpg",
+    description: "Hands-on primary school activity session fostering curiosity and creative expression."
+  },
+  {
+    id: "gal-photo-4",
+    title: "Cultural Stage Program & Celebrations",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/F4wdx84Z/IMG-20260729-141502.jpg",
+    description: "Vibrant stage performances during school annual day celebrations."
+  },
+  {
+    id: "gal-photo-5",
+    title: "Tree Plantation & Eco Awareness",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/RGZpWSXW/IMG-20260729-141558-2.jpg",
+    description: "Planting saplings on World Environment Day to instill ecological responsibility."
+  },
+  {
+    id: "gal-photo-6",
+    title: "Student Parliament Dignitaries Inauguration",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/ychCVVN1/IMG-20260729-142300.jpg",
+    description: "Inaugural ceremony of the Student Parliament Induction Session 2026-27."
+  },
+  {
+    id: "gal-photo-7",
+    title: "Open Air Amphitheatre Student Gathering",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/3Yy4sFbd/IMG-20260729-135500-2.jpg",
+    description: "Students seated at the grand open-air amphitheatre on Vidyagiri campus."
+  },
+  {
+    id: "gal-photo-8",
+    title: "Mass Assembly at Amphitheatre Grounds",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/1fjYFxTP/IMG-20260729-135545.jpg",
+    description: "School-wide morning prayer and song presentation in the open amphitheatre."
+  },
+  {
+    id: "gal-photo-9",
+    title: "Father's Day Special Parent Felicitation",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/606xzxsV/IMG-20260729-140501-2.jpg",
+    description: "Honouring fathers and celebrating paternal bond on Happy Father's Day."
+  },
+  {
+    id: "gal-photo-10",
+    title: "Doctor's Day Healthcare Awareness Rally",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/jvbQqfCh/IMG-20260729-150841.jpg",
+    description: "National Doctor's Day felicitation and medical appreciation events."
+  },
+  {
+    id: "gal-photo-11",
+    title: "Doctor's Day Medical Roleplay & Honour",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/BKKHsJ20/IMG-20260729-150921.jpg",
+    description: "Honouring doctors and healthcare heroes with flowers and student presentations."
+  },
+  {
+    id: "gal-photo-12",
+    title: "Medical Rescue Camp & First Aid Model",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/NGpCPdh/IMG-20260729-150716.jpg",
+    description: "Interactive medical rescue camp display created by primary students."
+  },
+  {
+    id: "gal-photo-13",
+    title: "Student Parliament Leadership Badge Ceremony",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/vxB0SxM0/IMG-20260729-142343.jpg",
+    description: "Pinning badges on elected student ministers and council members."
+  },
+  {
+    id: "gal-photo-14",
+    title: "House Captains Investiture Ceremony",
+    category: "Sports",
+    type: "image",
+    imageUrl: "https://i.ibb.co/QFSDDm66/IMG-20260729-142215.jpg",
+    description: "Felicitation of House Captains and Vice Captains with official sashes."
+  },
+  {
+    id: "gal-photo-15",
+    title: "Student Parliament Ministers Sashing",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/CKjxLbNx/IMG-20260729-142254.jpg",
+    description: "Dignitaries conferring sashes to the Prime Minister and cabinet student leaders."
+  },
+  {
+    id: "gal-photo-16",
+    title: "Cultural Folk Dance Performance",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/xqjMs3K8/IMG-20260729-142029.jpg",
+    description: "Colorful traditional folk dance performance by JSS SMCS students."
+  },
+  {
+    id: "gal-photo-17",
+    title: "Environment Day Rally with Placards",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/7t910fvM/IMG-20260729-141633.jpg",
+    description: "Students marching with green slogans and environmental awareness posters."
+  },
+  {
+    id: "gal-photo-18",
+    title: "Father's Day Ramp Walk & Fun Activities",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/TB7L3yXv/IMG-20260729-140532.jpg",
+    description: "Fathers walking the ramp with their children in traditional attire."
+  },
+  {
+    id: "gal-photo-19",
+    title: "Panoramic Aerial View of Open Air Theatre",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/20hP5f0V/IMG-20260729-135538.jpg",
+    description: "Bird's eye view of the amphitheatre seating packed with students."
+  },
+  {
+    id: "gal-photo-20",
+    title: "Mass Student Assembly & Song Recital",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/mF50Phwv/IMG-20260729-135536.jpg",
+    description: "Full student body assembled in uniform at the central open-air arena."
+  },
+  {
+    id: "gal-photo-21",
+    title: "Morning Prayer at Open Amphitheatre",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/9HXWW0HR/IMG-20260729-135515.jpg",
+    description: "Daily morning assembly prayer under the lush trees of Vidyagiri."
+  },
+  {
+    id: "gal-photo-22",
+    title: "Lush Campus Lawns & Sports Ground",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/GvbMM3yt/IMG-20260729-135219.jpg",
+    description: "Serene green surrounding of JSS SMCS campus in Vidyagiri, Dharwad."
+  },
+  {
+    id: "gal-photo-23",
+    title: "Aerial View of JSS SMCS Vidyagiri Dharwad",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/tMwmCrVf/IMG-20260729-135152.jpg",
+    description: "Drone view capturing the entire academic block and playground."
+  },
+  {
+    id: "gal-photo-24",
+    title: "Campus Aerial Overview & Athletic Arena",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/hxYThSWj/IMG-20260729-135015.jpg",
+    description: "Spectacular aerial shot of the school grounds and amphitheatre."
+  },
+  {
+    id: "gal-photo-25",
+    title: "Aerial View of Open Air Theatre Stage",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/HJTpB4J/IMG-20260729-135146.jpg",
+    description: "High-angle perspective of student assembly and main stage."
+  },
+  {
+    id: "gal-photo-26",
+    title: "Assembly Seating at Open Air Arena",
+    category: "Campus",
+    type: "image",
+    imageUrl: "https://i.ibb.co/7xfrWvX2/IMG-20260729-134918.jpg",
+    description: "Students attentively participating in the outdoor morning program."
+  },
+  {
+    id: "gal-photo-27",
+    title: "Ceremonial Lamp Lighting Ceremony",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/s9d6Kxsx/IMG-20260729-134849.jpg",
+    description: "Lighting of the auspicious lamp by chief guests and school management."
+  },
+  {
+    id: "gal-photo-28",
+    title: "Felicitation of Chief Guests & Dignitaries",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/mVfgVnvV/IMG-20260729-134844.jpg",
+    description: "Welcoming distinguished guests with floral bouquets and shawls."
+  },
+  {
+    id: "gal-photo-29",
+    title: "Live Musical Instrument & Choral Performance",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/JYSJZf7/IMG-20260729-134152.jpg",
+    description: "Student choir and musicians presenting inspirational songs."
+  },
+  {
+    id: "gal-photo-30",
+    title: "Mass Student Choir Presentation",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/5gKTDMmR/IMG-20260729-134137.jpg",
+    description: "Over 2000 students singing in unison during special school event."
+  },
+  {
+    id: "gal-photo-31",
+    title: "Vocal Music & Patriotic Song Performance",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/RTLqYfb6/IMG-20260729-134233.jpg",
+    description: "Young choir lead singers presenting inspiring melodies."
+  },
+  {
+    id: "gal-photo-32",
+    title: "Auditorium Special Event Gathering",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/27h6XSvk/IMG-20260729-133831.jpg",
+    description: "Indoor auditorium event with students, teachers, and dignitaries."
+  },
+  {
+    id: "gal-photo-33",
+    title: "Environment Day Poster Exhibition",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/CpXQPqyg/IMG-20260729-141458.jpg",
+    description: "Exhibition of environmental drawings and conservation projects."
+  },
+  {
+    id: "gal-photo-34",
+    title: "Felicitation of Chief Guests on Stage",
+    category: "Cultural",
+    type: "image",
+    imageUrl: "https://i.ibb.co/zWxsGZRh/IMG-20260729-134740.jpg",
+    description: "School Principal and management honouring visiting dignitaries."
+  },
+  {
+    id: "gal-photo-35",
+    title: "Doctor's Day Food & Nutrition Display Counter",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/V050mL5k/20260729-150402.jpg",
+    description: "Students presenting balanced diet and healthy nutrition counters."
+  },
+  {
+    id: "gal-photo-36",
+    title: "Doctor's Day Pharmacy & Medical Counter",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/Kx7hwtNk/20260729-150348.jpg",
+    description: "Mock medical pharmacy and first aid counter set up by students."
+  },
+  {
+    id: "gal-photo-37",
+    title: "Ayurveda & Traditional Medicine Exhibition",
+    category: "Academic",
+    type: "image",
+    imageUrl: "https://i.ibb.co/4g8YrVR3/20260729-150342.jpg",
+    description: "Student display on traditional Indian medicine and medicinal plants."
+  },
+  {
+    id: "gal-photo-38",
+    title: "Green Attire Eco Celebration",
+    category: "Celebrations",
+    type: "image",
+    imageUrl: "https://i.ibb.co/1xX0K2J/IMG-20260729-141056-2.jpg",
+    description: "Students wearing green dresses celebrating green environment day."
   }
 ];
 

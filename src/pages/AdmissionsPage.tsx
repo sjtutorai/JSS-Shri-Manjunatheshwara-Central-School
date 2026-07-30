@@ -110,11 +110,14 @@ export const AdmissionsPage: React.FC<AdmissionsPageProps> = ({ onSuccessSubmit 
           <span className="text-xs font-bold text-indigo-950 uppercase tracking-widest bg-amber-400 px-3.5 py-1.5 rounded-full border border-amber-300 shadow-sm inline-block">
             Academic Session 2026-2027
           </span>
+          <span className="ml-2 text-xs font-bold text-amber-300 uppercase tracking-widest bg-indigo-900/50 px-3.5 py-1.5 rounded-full border border-amber-500/30 inline-block mt-2 md:mt-0">
+            Admissions Open: June 1 - June 30
+          </span>
           <h1 className="text-3xl sm:text-5xl font-serif font-extrabold text-white tracking-tight">
             Online Admission Registration
           </h1>
           <p className="text-sm sm:text-base text-slate-200 max-w-2xl leading-relaxed">
-            Welcome to JSS Shri Manjunatheshwara Central School, Vidyagiri, Dharwad. Fill out the enquiry form below to initiate your child's registration.
+            Welcome to JSS Shri Manjunatheshwara Central School, Vidyagiri, Dharwad. Fill out the enquiry form below to initiate your child's registration. Admissions are currently open for the period of June 1 to June 30.
           </p>
         </div>
       </section>

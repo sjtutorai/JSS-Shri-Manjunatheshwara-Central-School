@@ -5,7 +5,6 @@ import {
   STATISTICS, 
   PRINCIPAL_MESSAGE, 
   FACILITIES, 
-  NEWS_EVENTS, 
   GALLERY_ITEMS, 
   TESTIMONIALS,
   ALL_TAGLINES
@@ -28,7 +27,8 @@ import {
   Phone, 
   MapPin, 
   FileText,
-  UserCheck
+  UserCheck,
+  PlayCircle
 } from 'lucide-react';
 
 interface HomePageProps {
@@ -43,6 +43,8 @@ export const HomePage: React.FC<HomePageProps> = ({
   onOpenDisclosureModal
 }) => {
   const [taglineIndex, setTaglineIndex] = useState(0);
+  const [galleryCategory, setGalleryCategory] = useState<string>('All');
+  const [visibleGalleryCount, setVisibleGalleryCount] = useState<number>(18);
 
   useEffect(() => {
     const interval = setInterval(() => {
@@ -50,6 +52,12 @@ export const HomePage: React.FC<HomePageProps> = ({
     }, 3000);
     return () => clearInterval(interval);
   }, []);
+
+  const filteredGalleryItems = GALLERY_ITEMS.filter((item) => {
+    if (galleryCategory === 'All') return true;
+    if (galleryCategory === 'Videos') return item.type === 'video';
+    return item.category === galleryCategory;
+  });
 
   return (
     <div className="space-y-16 pb-12 font-sans">
@@ -375,64 +383,37 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* 7. Latest News & Upcoming Events */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-8">
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
-          <div>
-            <span className="text-xs font-bold text-amber-800 uppercase tracking-widest bg-amber-100/80 px-3.5 py-1 rounded-full border border-amber-200">Updates & Circulars</span>
-            <h2 className="text-2xl sm:text-3xl font-serif font-bold text-indigo-950 mt-2">Latest News & School Circulars</h2>
-          </div>
-          <button
-            onClick={() => setActiveTab('news')}
-            className="flex items-center gap-1.5 text-xs font-bold text-indigo-900 hover:text-indigo-700 bg-white/80 px-4 py-2 rounded-full border border-white shadow-xs"
-          >
-            <span>View All Announcements</span>
-            <ArrowRight className="w-4 h-4" />
-          </button>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-          {NEWS_EVENTS.slice(0, 3).map((item) => (
-            <div key={item.id} className="backdrop-blur-xl bg-white/70 rounded-[28px] p-6 border border-white/80 shadow-xl hover:shadow-2xl transition-all flex flex-col justify-between space-y-4">
-              <div className="space-y-2">
-                <div className="flex items-center justify-between text-xs">
-                  <span className={`px-3 py-1 rounded-full text-[10px] font-bold uppercase backdrop-blur-sm border ${
-                    item.category === 'Circular' ? 'bg-amber-100/80 text-amber-900 border-amber-200' :
-                    item.category === 'Achievement' ? 'bg-emerald-100/80 text-emerald-900 border-emerald-200' : 'bg-indigo-100/80 text-indigo-900 border-indigo-200'
-                  }`}>
-                    {item.category}
-                  </span>
-                  <span className="text-slate-500 flex items-center gap-1 text-[11px] font-medium">
-                    <Calendar className="w-3 h-3 text-indigo-700" />
-                    <span>{item.date}</span>
-                  </span>
-                </div>
-                <h3 className="text-sm font-bold text-indigo-950 leading-snug line-clamp-2">{item.title}</h3>
-                <p className="text-xs text-slate-600 line-clamp-3 leading-relaxed">{item.summary}</p>
-              </div>
-
-              <button
-                onClick={() => setActiveTab('news')}
-                className="text-xs font-bold text-indigo-900 hover:text-indigo-700 pt-3 border-t border-white/80 flex items-center justify-between w-full"
-              >
-                <span>Read Full Announcement</span>
-                <ChevronRight className="w-4 h-4" />
-              </button>
-            </div>
-          ))}
-        </div>
-      </section>
-
-      {/* 8. Gallery Highlights */}
+      {/* 7. Gallery Highlights */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6">
         <div className="text-center max-w-2xl mx-auto space-y-1">
           <span className="text-xs font-bold text-indigo-900 uppercase tracking-widest bg-indigo-100/80 px-3.5 py-1 rounded-full border border-indigo-200">Visual Campus Life</span>
           <h2 className="text-2xl sm:text-3xl font-serif font-bold text-indigo-950 mt-1">Campus Gallery Highlights</h2>
-          <p className="text-xs text-slate-500">Click any photograph to view in full lightbox preview.</p>
+          <p className="text-xs text-slate-500">Explore events, celebrations, and campus life at JSS SMCS Dharwad. Click any item for full preview.</p>
         </div>
 
+        {/* Category Filters */}
+        <div className="flex flex-wrap items-center justify-center gap-2 pt-1">
+          {['All', 'Campus', 'Academic', 'Sports', 'Cultural', 'Celebrations'].map((cat) => (
+            <button
+              key={cat}
+              onClick={() => {
+                setGalleryCategory(cat);
+                setVisibleGalleryCount(18);
+              }}
+              className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all shadow-xs ${
+                galleryCategory === cat
+                  ? 'bg-indigo-950 text-amber-300 border border-amber-400/30'
+                  : 'bg-white/80 hover:bg-white text-slate-700 border border-slate-200 hover:border-indigo-300'
+              }`}
+            >
+              {cat}
+            </button>
+          ))}
+        </div>
+
+        {/* Gallery Grid */}
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3">
-          {GALLERY_ITEMS.map((item) => (
+          {filteredGalleryItems.slice(0, visibleGalleryCount).map((item) => (
             <div
               key={item.id}
               onClick={() => onOpenLightbox(item)}
@@ -444,13 +425,32 @@ export const HomePage: React.FC<HomePageProps> = ({
                 referrerPolicy="no-referrer"
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-indigo-950/90 via-indigo-950/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-2.5 flex flex-col justify-end text-white text-[10px]">
+              {item.type === 'video' && (
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="bg-black/50 rounded-full p-2.5 backdrop-blur-sm group-hover:scale-110 transition-transform shadow-md border border-amber-400/40">
+                    <PlayCircle className="w-8 h-8 text-amber-300" />
+                  </div>
+                </div>
+              )}
+              <div className="absolute inset-0 bg-gradient-to-t from-indigo-950/95 via-indigo-950/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity p-2.5 flex flex-col justify-end text-white text-[10px]">
                 <p className="font-bold truncate">{item.title}</p>
                 <p className="text-amber-300 font-medium">{item.category}</p>
               </div>
             </div>
           ))}
         </div>
+
+        {/* Load More Button */}
+        {filteredGalleryItems.length > visibleGalleryCount && (
+          <div className="text-center pt-2">
+            <button
+              onClick={() => setVisibleGalleryCount((prev) => prev + 18)}
+              className="px-6 py-2.5 bg-indigo-950 hover:bg-indigo-900 text-amber-300 font-bold text-xs rounded-full border border-amber-400/30 shadow-md transition-all hover:scale-105"
+            >
+              Show More Photos ({filteredGalleryItems.length - visibleGalleryCount} remaining)
+            </button>
+          </div>
+        )}
       </section>
 
       {/* 9. Parent & Alumni Testimonials */}

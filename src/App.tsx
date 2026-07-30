@@ -11,7 +11,6 @@ import { SuccessModal } from './components/SuccessModal';
 import { HomePage } from './pages/HomePage';
 import { AboutPage } from './pages/AboutPage';
 import { PrincipalPage } from './pages/PrincipalPage';
-import { NewsPage } from './pages/NewsPage';
 import { AdmissionsPage } from './pages/AdmissionsPage';
 import { ContactPage } from './pages/ContactPage';
 
@@ -74,13 +73,6 @@ export default function App() {
         {activeTab === 'about' && <AboutPage />}
 
         {activeTab === 'principal' && <PrincipalPage />}
-
-        {activeTab === 'news' && (
-          <NewsPage 
-            setActiveTab={setActiveTab}
-            onOpenDisclosureModal={() => setIsDisclosureModalOpen(true)}
-          />
-        )}
 
         {activeTab === 'admissions' && (
           <AdmissionsPage 

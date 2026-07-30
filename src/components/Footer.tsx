@@ -96,14 +96,6 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenDisclosureMo
               </li>
               <li>
                 <button 
-                  onClick={() => navigateTo('news')} 
-                  className="hover:text-amber-300 transition-colors flex items-center gap-1.5"
-                >
-                  <span className="text-amber-400">›</span> Circulars & Upcoming Events
-                </button>
-              </li>
-              <li>
-                <button 
                   onClick={() => navigateTo('admissions')} 
                   className="hover:text-amber-300 transition-colors flex items-center gap-1.5"
                 >
