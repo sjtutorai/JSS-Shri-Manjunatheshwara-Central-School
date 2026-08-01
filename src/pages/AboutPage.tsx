@@ -33,11 +33,11 @@ export const AboutPage: React.FC = () => {
             </p>
           </div>
           
-          {/* JSS SMCS Official Crest / Logo */}
+          {/* JSS SMCS Crest / Logo */}
           <div className="w-24 h-24 sm:w-28 sm:h-28 bg-white rounded-full p-2 border-4 border-amber-300/80 shadow-2xl shrink-0 flex items-center justify-center overflow-hidden">
             <img 
               src={SCHOOL_INFO.logoUrl} 
-              alt="JSS SMCS Official Crest Logo" 
+              alt="JSS SMCS Crest Logo" 
               className="w-full h-full object-contain"
               referrerPolicy="no-referrer"
             />

@@ -76,7 +76,7 @@ export const LightboxModal: React.FC<LightboxModalProps> = ({
         <div className="p-6 space-y-2 text-white">
           <div className="flex items-center gap-2 text-amber-300 text-xs font-bold">
             <ImageIcon className="w-4 h-4" />
-            <span>JSS SMCS Official Campus Gallery</span>
+            <span>JSS SMCS Campus Gallery</span>
           </div>
           <h3 className="text-xl font-serif font-bold text-white">{item.title}</h3>
           <p className="text-sm text-slate-200 leading-relaxed">{item.description}</p>

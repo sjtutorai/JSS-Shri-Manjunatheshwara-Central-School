@@ -95,7 +95,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             <div className="w-14 h-14 bg-white rounded-full flex items-center justify-center p-1 ring-4 ring-indigo-900/10 shadow-md group-hover:scale-105 transition-transform shrink-0 overflow-hidden border border-amber-200">
               <img 
                 src={SCHOOL_INFO.logoUrl} 
-                alt="JSS SMCS Official Logo" 
+                alt="JSS SMCS Logo" 
                 className="w-full h-full object-contain"
                 referrerPolicy="no-referrer"
               />

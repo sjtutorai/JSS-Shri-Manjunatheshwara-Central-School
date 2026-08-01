@@ -42,7 +42,7 @@ export const Footer: React.FC<FooterProps> = ({ setActiveTab, onOpenDisclosureMo
               <div className="w-12 h-12 rounded-full bg-white text-indigo-950 flex items-center justify-center p-1 shadow-md shrink-0 border border-amber-300 overflow-hidden">
                 <img 
                   src={SCHOOL_INFO.logoUrl} 
-                  alt="JSS SMCS Official Logo" 
+                  alt="JSS SMCS Logo" 
                   className="w-full h-full object-contain"
                   referrerPolicy="no-referrer"
                 />
