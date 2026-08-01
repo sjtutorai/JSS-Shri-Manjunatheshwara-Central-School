@@ -91,11 +91,14 @@ export const HomePage: React.FC<HomePageProps> = ({
 
           {/* Headline & Slogan */}
           <div className="space-y-4 max-w-4xl mx-auto">
-            <h1 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-extrabold text-white tracking-tight leading-[1.1]">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-serif font-extrabold text-white tracking-tight leading-[1.1]">
               JSS Shri Manjunatheshwara <span className="text-indigo-300">Central School</span>
             </h1>
-            <p className="text-lg sm:text-xl font-serif text-amber-200/90 italic">
-              Vidyagiri, Dharwad • CBSE Affiliated (Affiliation No. 830130)
+            <p className="text-xl sm:text-2xl font-serif text-amber-200/90 font-semibold mt-2">
+              Vidyagiri, Dharwad
+            </p>
+            <p className="text-base sm:text-lg text-slate-200 italic mt-1">
+              CBSE Affiliated (Affiliation No. 830130)
             </p>
             <p className="text-sm sm:text-base text-slate-200 max-w-2xl mx-auto leading-relaxed">
               Nurturing intellect, ethical integrity, and academic mastery in the cultural heartland of Karnataka under the divine inspiration of His Holiness Jagadguru Sri Shivarathri Deshikendra Mahaswamiji.
